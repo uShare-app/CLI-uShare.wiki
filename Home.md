@@ -1,7 +1,7 @@
 #Welcome to the CLI-Uplmg wiki!
 ## You can find here commands and her description :
 ### _**Upload File**_
-#####Information
+####Information
 This commands allow you to upload a file (img, zip or all of what you want share) easily and fast<br>
 This commands return a link with the URL of your uploaded file
 ####Usage
