@@ -1,6 +1,6 @@
 # _**Download File**_
 ###Information
-This commands allow you to download a file on the server
+This command allow you to download a file on the server
 ###Usage
 Use `uplmg download <shortname or url>` <br>
 ###Example
