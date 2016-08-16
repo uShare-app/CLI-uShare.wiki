@@ -5,7 +5,7 @@ This command return a link with the URL of your uploaded file
 ###Usage
 Use `uplmg <file>` OR `uplmg upload <file>`<br>
 You can add one argument `-c` for copy the link in the copyboard
-###Example
+###Examples
 `uplmg log.txt` : Upload the file `log.txt` on the server<br>
 `uplmg /home/someuser/Pictures/hello.png -c` : Upload the file `hello.png` on the server and paste in your clipboard the link<br>
 `uplmg ./../Download/someFile.zip` : Upload the file `someFile.zip` on the server
