@@ -1,7 +1,7 @@
 # _**Upload File**_
 ###Information
-This commands allow you to upload a file (img, zip or all of what you want share) easily and fast<br>
-This commands return a link with the URL of your uploaded file
+This command allow you to upload a file (img, zip or all of what you want share) easily and fast<br>
+This command return a link with the URL of your uploaded file
 ###Usage
 Use `uplmg <file>` OR `uplmg upload <file>`<br>
 You can add one argument `-c` for copy the link in the copyboard
