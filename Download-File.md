@@ -8,4 +8,6 @@ Use `ushare download <shortname or url>` <br>
 `ushare download http://uplmg.com/cuw` : also Works<br>
 
 If you know an another server based on uShare server, you can write<br>
-`ushare download http://someUrlWithuShareServer.dot/shortname` 
+`ushare download http://someUrlWithuShareServer.dot/shortname`
+###Return
+Nothing
