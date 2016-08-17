@@ -5,7 +5,7 @@
 * [Show Headers](https://github.com/uShare-app/CLI-uShare/wiki/Show-Headers)
 
 ###Stats
-* Show Stats
+* [Show Stats](https://github.com/uShare-app/CLI-uShare/wiki/Show-Stats)
 
 ###Search
 * Search File
