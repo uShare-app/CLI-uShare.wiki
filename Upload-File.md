@@ -9,3 +9,5 @@ You can add one argument `-c` for copy the link in the copyboard
 `ushare log.txt` : Upload the file `log.txt` on the server<br>
 `ushare /home/someuser/Pictures/hello.png -c` : Upload the file `hello.png` on the server and copy the link of the URL in your clipboard<br>
 `ushare ./../Download/someFile.zip` : Upload the file `someFile.zip` on the server
+###Return
+Return the url of the file
