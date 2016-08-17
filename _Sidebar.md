@@ -8,4 +8,4 @@
 * [Show Stats](https://github.com/uShare-app/CLI-uShare/wiki/Show-Stats)
 
 ###Search
-* Search File
+* [Search File](https://github.com/uShare-app/CLI-uShare/wiki/Search-File)
