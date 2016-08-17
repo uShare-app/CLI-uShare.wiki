@@ -1,6 +1,5 @@
 # _**Upload File**_
 ###Information
-ROUTE : `/file/upload`<br>
 This command allow you to upload a file (img, zip or all of what you want share) easily and fast<br>
 This command return a link with the URL of your uploaded file<
 ###Usage
