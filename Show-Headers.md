@@ -1,6 +1,6 @@
 # _**Show Headers**_
 ###Information
-This command allow you to show the headers of a specific file, 
+This command allows you to show the headers of a specific file, 
 ###Usage
 Use `ushare showheaders <shortname>` <br>
 ###Example
