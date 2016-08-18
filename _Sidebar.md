@@ -9,3 +9,4 @@
 
 ###Search
 * [Search File](https://github.com/uShare-app/CLI-uShare/wiki/Search-File)
+* [History](https://github.com/uShare-app/CLI-uShare/wiki/History)
